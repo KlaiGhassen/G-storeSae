@@ -1,12 +1,12 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
-class GameCard extends StatelessWidget {
+class Listviewitem extends StatelessWidget {
   final String gameImageLink;
   final String gameName;
   final String gamePrice;
 
-  const GameCard(
+  const Listviewitem(
       {super.key,
       required this.gameImageLink,
       required this.gameName,
